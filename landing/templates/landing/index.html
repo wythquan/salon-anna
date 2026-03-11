@@ -1,0 +1,529 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salón Anna – Hlavná 25, Košice</title>
+    <meta name="description" content="Salón Anna na Hlavnej 25 v Košiciach – 15+ rokov majstrovského vlasového dizajnu a estetickej medicíny v srdci Starého Mesta." />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="{% static 'landing/css/styles.css' %}" />
+</head>
+<body class="lang-sk">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-mark">A</span>
+                <div class="logo-text">
+                    <span class="logo-name">Salón Anna</span>
+                    <span class="logo-location">
+                        <span class="lang-sk">Hlavná 25, Košice</span>
+                        <span class="lang-en">Hlavná 25, Košice – Old Town</span>
+                    </span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <a href="#services" class="nav-link">
+                    <span class="lang-sk">Služby</span>
+                    <span class="lang-en">Services</span>
+                </a>
+                <a href="#reviews" class="nav-link">
+                    <span class="lang-sk">Recenzie</span>
+                    <span class="lang-en">Reviews</span>
+                </a>
+                <a href="#location" class="nav-link">
+                    <span class="lang-sk">Kontakt</span>
+                    <span class="lang-en">Contact</span>
+                </a>
+            </nav>
+            <div class="header-right">
+                <a href="tel:+421907252555" class="header-phone">
+                    0907 252 555
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="hero-overline">
+                        <span class="lang-sk">Prémiový salón krásy v srdci Starého Mesta</span>
+                        <span class="lang-en">Premium beauty salon in Košice Old Town</span>
+                    </p>
+                    <h1 class="hero-title">
+                        <span class="lang-sk">Salón Anna na Hlavnej 25 – 15+ rokov krásy v Košiciach</span>
+                        <span class="lang-en">Salón Anna on Hlavná 25 – 15+ years of trusted beauty care</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        <span class="lang-sk">
+                            Spojenie majstrovského vlasového dizajnu a estetickej medicíny. Odborná starostlivosť o dlhé a vlnité vlasy,
+                            jemné omladzujúce procedúry a výsledky, ktorým môžete dôverovať.
+                        </span>
+                        <span class="lang-en">
+                            Where expert hair design meets aesthetic medicine. Specialised in long and curly hair, with subtle rejuvenating
+                            treatments and results you can truly rely on.
+                        </span>
+                    </p>
+                    <div class="hero-cta">
+                        <a href="tel:+421907252555" class="btn btn-primary">
+                            <span class="lang-sk">Objednať sa telefonicky</span>
+                            <span class="lang-en">Call to book</span>
+                        </a>
+                        <a href="https://www.facebook.com/KozmetikaAnna#" class="btn btn-outline" id="facebook-link" target="_blank" rel="noopener">
+                            <span class="lang-sk">Napísať nám na Facebooku</span>
+                            <span class="lang-en">Message us on Facebook</span>
+                        </a>
+                    </div>
+                    <p class="hero-micro">
+                        <span class="lang-sk">Salón s vernými klientkami viac ako 15 rokov.</span>
+                        <span class="lang-en">A salon trusted by local clients for more than 15 years.</span>
+                    </p>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-image-overlay">
+                            <div class="hero-image-text">
+                                <p class="hero-image-title">
+                                    <span class="lang-sk">Staré Mesto, Košice</span>
+                                    <span class="lang-en">Old Town, Košice</span>
+                                </p>
+                                <p class="hero-image-subtitle">
+                                    <span class="lang-sk">Old‑world European charm &amp; modern clinical precision.</span>
+                                    <span class="lang-en">Old‑world European charm &amp; modern clinical precision.</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="hero-badge">
+                            <span class="hero-badge-years">15+</span>
+                            <span class="hero-badge-text">
+                                <span class="lang-sk">rokov dôvery</span>
+                                <span class="lang-en">years of trust</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about" id="about">
+            <div class="container two-column">
+                <div>
+                    <h2 class="section-title">
+                        <span class="lang-sk">Salón, ktorý pozná Košice už viac ako 15 rokov</span>
+                        <span class="lang-en">A salon Košice has trusted for over 15 years</span>
+                    </h2>
+                    <p class="section-text">
+                        <span class="lang-sk">
+                            Salón Anna vznikol s víziou priniesť do centra Košíc miesto, kde sa spája remeselná zručnosť, estetika
+                            a úprimná starostlivosť o človeka. Už viac ako 15 rokov vítame klientky a klientov na Hlavnej ulici,
+                            v srdci Starého Mesta. Mnohí z nich sú s nami od začiatku a berú nás ako svoj istý bod krásy
+                            v každodennom živote.
+                        </span>
+                        <span class="lang-en">
+                            Salón Anna was created with a clear vision – to bring a place of craftsmanship, aesthetics, and genuine care
+                            right into the centre of Košice. For more than 15 years, we have welcomed clients on Hlavná Street,
+                            in the heart of the Old Town. Many of them have stayed with us since the very beginning, seeing us
+                            as their constant beauty point in everyday life.
+                        </span>
+                    </p>
+                    <p class="section-text">
+                        <span class="lang-sk">
+                            Majiteľka Anna je známa svojou špecializáciou na dlhé a vlnité vlasy, precízne strihy a prirodzené línie,
+                            ktoré rešpektujú individuálne črty tváre. Každý strih, farbenie či ošetrenie je navrhnuté tak, aby ste
+                            zo salónu odišli s pocitom, že ste v tom najlepšom možnom vydaní seba.
+                        </span>
+                        <span class="lang-en">
+                            Owner Anna is renowned for her expertise in long and curly hair, precise cuts, and natural lines that respect
+                            each person’s unique features. Every cut, colour, and treatment is designed so you leave the salon
+                            feeling like the best version of yourself.
+                        </span>
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <h3 class="about-subtitle">
+                        <span class="lang-sk">Čo pre nás znamená krása</span>
+                        <span class="lang-en">What beauty means to us</span>
+                    </h3>
+                    <ul class="about-list">
+                        <li>
+                            <span class="lang-sk">Rešpekt k prirodzenosti</span>
+                            <span class="lang-en">Respect for natural beauty</span>
+                        </li>
+                        <li>
+                            <span class="lang-sk">Dôvera a stabilita</span>
+                            <span class="lang-en">Trust and stability</span>
+                        </li>
+                        <li>
+                            <span class="lang-sk">Odbornosť potvrdená rokmi praxe</span>
+                            <span class="lang-en">Expertise proven by years of practice</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section services" id="services">
+            <div class="container">
+                <h2 class="section-title center">
+                    <span class="lang-sk">Služby</span>
+                    <span class="lang-en">Services</span>
+                </h2>
+                <div class="services-grid">
+                    <!-- Hair Design -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <span class="lang-sk">Vlasový dizajn</span>
+                            <span class="lang-en">Hair Design</span>
+                        </h3>
+                        <p class="service-intro">
+                            <span class="lang-sk">
+                                Špecializujeme sa na dlhé, vlnité a náročné vlasy, pri ktorých sa prejavuje rozdiel medzi bežným strihom
+                                a majstrovským tvarom. Každá návšteva začína konzultáciou a končí účesom, ktorý funguje v každodennom živote.
+                            </span>
+                            <span class="lang-en">
+                                We specialise in long, curly, and demanding hair, where the difference between a basic cut and a true master
+                                shape becomes visible. Every visit starts with a consultation and ends with hair that works in real life.
+                            </span>
+                        </p>
+                        <ul class="service-list">
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Strihy a styling</span>
+                                    <span class="lang-en">Cuts &amp; styling</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Precízne dámske a pánske strihy, fénovanie a spoločenský styling.</span>
+                                    <span class="lang-en">Precise women’s and men’s cuts, blow‑dries, and styling for special occasions.</span>
+                                </span>
+                            </li>
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Dlhé a vlnité vlasy</span>
+                                    <span class="lang-en">Long &amp; curly hair</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Techniky, ktoré rešpektujú textúru, objem a prirodzený pohyb vlasov.</span>
+                                    <span class="lang-en">Techniques that respect natural texture, volume, and movement.</span>
+                                </span>
+                            </li>
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Farbenie a melír</span>
+                                    <span class="lang-en">Colour &amp; highlights</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Lesk, hĺbka a prirodzené prechody odtieňov od jemného zosvetlenia po výraznejší dizajn.</span>
+                                    <span class="lang-en">Shine, depth, and natural transitions from subtle brightening to expressive colour design.</span>
+                                </span>
+                            </li>
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Regeneračné kúry</span>
+                                    <span class="lang-en">Repair treatments</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Cielená starostlivosť pre poškodené, suché alebo namáhané vlasy.</span>
+                                    <span class="lang-en">Targeted care for damaged, dry, or stressed hair.</span>
+                                </span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Aesthetic Medicine -->
+                    <article class="service-card">
+                        <h3 class="service-title">
+                            <span class="lang-sk">Estetická medicína</span>
+                            <span class="lang-en">Aesthetic Medicine</span>
+                        </h3>
+                        <p class="service-intro">
+                            <span class="lang-sk">
+                                V Salóne Anna spájame starostlivosť o vlasy s premyslenými estetickými ošetreniami. Naším cieľom je
+                                svieži, oddýchnutý vzhľad – nie zmena vašej tváre. Ošetrenia sú vykonávané skúseným tímom s dôrazom
+                                na bezpečnosť a prirodzený výsledok.
+                            </span>
+                            <span class="lang-en">
+                                At Salón Anna, we connect hair care with thoughtful aesthetic treatments. Our goal is a fresh, rested look,
+                                not changing your face. Procedures are performed by an experienced team focused on safety and natural results.
+                            </span>
+                        </p>
+                        <ul class="service-list">
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Botox a omladzujúce injekcie</span>
+                                    <span class="lang-en">Botox &amp; rejuvenating injections</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Cielené vyhladenie mimických vrások a obnova objemu s jemným, prirodzeným efektom.</span>
+                                    <span class="lang-en">Targeted softening of expression lines and restoring volume with a subtle, natural effect.</span>
+                                </span>
+                            </li>
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Ošetrenia pleti</span>
+                                    <span class="lang-en">Skin treatments</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Profesionálna starostlivosť pre unavenú, suchú alebo problematickú pleť.</span>
+                                    <span class="lang-en">Professional care for tired, dry, or problematic skin.</span>
+                                </span>
+                            </li>
+                            <li>
+                                <span class="service-label">
+                                    <span class="lang-sk">Konzultácia estetického plánu</span>
+                                    <span class="lang-en">Aesthetic consultation</span>
+                                </span>
+                                <span class="service-desc">
+                                    <span class="lang-sk">Diskrétna konzultácia a nastavenie realistického, prirodzeného plánu ošetrení.</span>
+                                    <span class="lang-en">A discreet consultation and realistic, natural‑looking treatment plan.</span>
+                                </span>
+                            </li>
+                        </ul>
+                        <p class="service-note">
+                            <span class="lang-sk">Každé ošetrenie prebieha po dôkladnej konzultácii a s rešpektom k vášmu zdraviu.</span>
+                            <span class="lang-en">Every treatment starts with a careful consultation and full respect for your health.</span>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why us -->
+        <section class="section why-us">
+            <div class="container">
+                <h2 class="section-title center">
+                    <span class="lang-sk">Prečo si Košice vyberajú Salón Anna</span>
+                    <span class="lang-en">Why Košice chooses Salón Anna</span>
+                </h2>
+                <div class="why-grid">
+                    <div class="why-item">
+                        <h3>
+                            <span class="lang-sk">15+ rokov stability</span>
+                            <span class="lang-en">15+ years of stability</span>
+                        </h3>
+                        <p>
+                            <span class="lang-sk">Stály tím, verné klientky a salón, ktorý je súčasťou každodenného života v centre Košíc.</span>
+                            <span class="lang-en">A steady team, loyal clients, and a salon that has become part of everyday life in the city centre.</span>
+                        </p>
+                    </div>
+                    <div class="why-item">
+                        <h3>
+                            <span class="lang-sk">Špecialista na dlhé a vlnité vlasy</span>
+                            <span class="lang-en">Expert in long and curly hair</span>
+                        </h3>
+                        <p>
+                            <span class="lang-sk">Cit pre línie, objem a prirodzený pohyb vlasov, ktorý odlišuje bežný strih od majstrovského.</span>
+                            <span class="lang-en">An eye for lines, volume, and natural movement that separates a basic cut from a master one.</span>
+                        </p>
+                    </div>
+                    <div class="why-item">
+                        <h3>
+                            <span class="lang-sk">Vlasy aj pleť na jednom mieste</span>
+                            <span class="lang-en">Hair and skin in one place</span>
+                        </h3>
+                        <p>
+                            <span class="lang-sk">Spojenie salónu a estetickej starostlivosti s rozvahou – bez prázdnych sľubov.</span>
+                            <span class="lang-en">Hair salon and aesthetic care brought together with balance – without empty promises.</span>
+                        </p>
+                    </div>
+                    <div class="why-item">
+                        <h3>
+                            <span class="lang-sk">Výnimočná poloha v Starom Meste</span>
+                            <span class="lang-en">Exceptional Old Town location</span>
+                        </h3>
+                        <p>
+                            <span class="lang-sk">Hlavná 25 – pár krokov od všetkého dôležitého v Košiciach.</span>
+                            <span class="lang-en">Hlavná 25 – just steps away from the best of Košice.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="section reviews" id="reviews">
+            <div class="container">
+                <div class="reviews-header">
+                    <div>
+                        <h2 class="section-title">
+                            <span class="lang-sk">Čo o nás hovoria klienti</span>
+                            <span class="lang-en">What our clients say</span>
+                        </h2>
+                        <p class="section-text">
+                            <span class="lang-sk">
+                                Najviac si vážime to, že sa k nám klienti vracajú roky. Mnohé z nich chodia do Salónu Anna vyše 15 rokov
+                                a berú nás ako svoje isté miesto pre vlasy aj pleť.
+                            </span>
+                            <span class="lang-en">
+                                What matters most to us is that our clients keep coming back. Many have been visiting Salón Anna for over
+                                15 years, trusting us with both their hair and skin.
+                            </span>
+                        </p>
+                    </div>
+                    <div class="rating-card">
+                        <div class="rating-value">4.6</div>
+                        <div class="rating-stars">★★★★★</div>
+                        <p class="rating-text">
+                            <span class="lang-sk">Na základe 28 recenzií Google</span>
+                            <span class="lang-en">Based on 28 Google reviews</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <p class="review-text">
+                            <span class="lang-sk">
+                                Do Salónu Anna chodím viac ako 15 rokov. Anna vždy presne vie, čo moje vlasy potrebujú a nikdy som
+                                neodchádzala sklamaná.
+                            </span>
+                            <span class="lang-en">
+                                I’ve been coming to Salón Anna for more than 15 years. Anna always knows exactly what my long hair needs
+                                and I have never left disappointed.
+                            </span>
+                        </p>
+                    </article>
+                    <article class="review-card">
+                        <p class="review-text">
+                            <span class="lang-sk">
+                                Profesionálny prístup, príjemná atmosféra a výsledky, ktoré vydržia. Oceňujem, že odporúčajú len to,
+                                čo má naozaj zmysel.
+                            </span>
+                            <span class="lang-en">
+                                Professional approach, cosy atmosphere, and results that last. I appreciate that they only recommend
+                                treatments that truly make sense.
+                            </span>
+                        </p>
+                    </article>
+                    <article class="review-card">
+                        <p class="review-text">
+                            <span class="lang-sk">
+                                Estetické ošetrenia sú veľmi citlivé – vyzerám oddýchnuto, ale prirodzene. Presne to som hľadala.
+                            </span>
+                            <span class="lang-en">
+                                The aesthetic treatments are very subtle – I look rested but still completely natural. Exactly what I was looking for.
+                            </span>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact -->
+        <section class="section location" id="location">
+            <div class="container two-column">
+                <div>
+                    <h2 class="section-title">
+                        <span class="lang-sk">Nájdete nás v centre Košíc</span>
+                        <span class="lang-en">Find us in the heart of Košice</span>
+                    </h2>
+                    <p class="section-text">
+                        <span class="lang-sk">
+                            Salón Anna sídli na Hlavnej 25, priamo v Starom Meste Košíc. Vďaka centrálnej polohe nás ľahko
+                            spojíte s každodennými povinnosťami či prechádzkou mestom.
+                        </span>
+                        <span class="lang-en">
+                            Salón Anna is located on Hlavná 25, right in Košice Old Town. Thanks to our central location, it is easy
+                            to combine your visit with work, shopping, or a walk through the city.
+                        </span>
+                    </p>
+                    <div class="contact-block">
+                        <div class="contact-item">
+                            <h3>
+                                <span class="lang-sk">Adresa</span>
+                                <span class="lang-en">Address</span>
+                            </h3>
+                            <p>
+                                Salón Anna<br />
+                                Hlavná 25<br />
+                                040 01 Košice – Staré Mesto
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>
+                                <span class="lang-sk">Telefón</span>
+                                <span class="lang-en">Phone</span>
+                            </h3>
+                            <p>
+                                <a href="tel:+421907252555">+421 907 252 555</a>
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Facebook</h3>
+                            <p>
+                                <a href="https://www.facebook.com/KozmetikaAnna#" id="facebook-link-secondary" target="_blank" rel="noopener">
+                                    <span class="lang-sk">Salón Anna Košice na Facebooku</span>
+                                    <span class="lang-en">Salón Anna Košice on Facebook</span>
+                                </a>
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>
+                                <span class="lang-sk">Otváracie hodiny</span>
+                                <span class="lang-en">Opening hours</span>
+                            </h3>
+                            <p>
+                                <span class="lang-sk">Po–Pia do 18:00 (podľa objednávok možná individuálna dohoda)</span>
+                                <span class="lang-en">Mon–Fri until 18:00 (individual appointments on request)</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="location-cta">
+                        <a href="tel:+421907252555" class="btn btn-primary">
+                            <span class="lang-sk">Zavolať a objednať sa</span>
+                            <span class="lang-en">Call and book</span>
+                        </a>
+                        <a href="https://www.facebook.com/KozmetikaAnna#" class="btn btn-outline" id="facebook-link-tertiary" target="_blank" rel="noopener">
+                            <span class="lang-sk">Kontaktovať cez Facebook</span>
+                            <span class="lang-en">Contact via Facebook</span>
+                        </a>
+                    </div>
+                    <p class="location-note">
+                        <span class="lang-sk">Kliknite na mapu a nechajte sa k nám doviesť navigáciou.</span>
+                        <span class="lang-en">Click the map and let navigation guide you to us.</span>
+                    </p>
+                </div>
+                <div class="map-wrapper">
+                    <iframe
+                        title="Mapa – Salón Anna, Hlavná 111/25, Košice"
+                        src="https://www.google.com/maps?q=Sal%C3%B3n%20Anna%2C%20Hlavn%C3%A1%20111%2F25%2C%20040%2001%20Ko%C5%A1ice&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <p>
+                    <span class="lang-sk">Salón Anna – 15+ rokov krásy v centre Košíc.</span>
+                    <span class="lang-en">Salón Anna – 15+ years of beauty in the heart of Košice.</span>
+                </p>
+            </div>
+            <div class="footer-nav">
+                <a href="#services">
+                    <span class="lang-sk">Služby</span>
+                    <span class="lang-en">Services</span>
+                </a>
+                <a href="#reviews">
+                    <span class="lang-sk">Recenzie</span>
+                    <span class="lang-en">Reviews</span>
+                </a>
+                <a href="#location">
+                    <span class="lang-sk">Kontakt</span>
+                    <span class="lang-en">Contact</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'landing/js/main.js' %}"></script>
+</body>
+</html>
+
